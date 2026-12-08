@@ -19,7 +19,7 @@ public class Produit {
     @Column(length = 50)
     public String nom;
 
-    @Column(length = 50)
+    @Column(length = 150)
     public String description;
 
     public Integer prix;
