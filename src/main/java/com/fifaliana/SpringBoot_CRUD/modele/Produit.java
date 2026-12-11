@@ -24,4 +24,9 @@ public class Produit {
 
     public Integer prix;
 
+    public Produit(String nom, String description, Integer prix) {
+        this.nom = nom;
+        this.description = description;
+        this.prix = prix;
+    }
 }
